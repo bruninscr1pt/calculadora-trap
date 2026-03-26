@@ -1,0 +1,104 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo da página */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #012f6c, #000000);
+    color: #fff;
+}
+
+/* Título */
+h1 {
+    position: absolute;
+    top: 30px;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+/* Container da calculadora */
+.calculadora {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 1.5rem;
+    text-align: right;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+/* Grid de botões */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Botões */
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    backdrop-filter: blur(5px);
+}
+
+/* Hover */
+button:hover {
+    background: rgb(0, 0, 0);
+    transform: scale(1.05);
+}
+
+/* Clique */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Botões de operação */
+button:nth-child(3),
+button:nth-child(4),
+button:nth-child(8),
+button:nth-child(12),
+button:nth-child(16),
+button:nth-child(18) {
+    background: #800000;
+}
+
+/* Igual (=) */
+button:last-child {
+    background: #ba0000;
+}
+
+/* HEADER */
+.header {
+  position: absolute;
+  top: 5px;   /* mais perto do topo */
+  left: 8px;  /* mais perto da esquerda */
+  
+}
